@@ -77,7 +77,7 @@ window.STICKERBOOK_GEOGRAPHY = [
     country: "Россия",
     lat: 59.9388,
     lon: 30.3150,
-    members: ["Зайкова Ксения"],
+    members: ["Зайкова Ксения", "Дженко Валерия"],
   },
  {
     city: "Дананг",
@@ -85,12 +85,5 @@ window.STICKERBOOK_GEOGRAPHY = [
     lat: 16.0486,
     lon: 108.2206,
     members: ["Дуванова Виктория"],
-  },
- {
-    city: "Санкт-Петербург",
-    country: "Россия",
-    lat: 59.938784,
-    lon: 30.314997,
-    members: ["Дженко Валерия"],
   },
 ];
