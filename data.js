@@ -279,7 +279,8 @@ window.STICKERBOOK_DATA = {
       "achievements": [
         "pochti",
         "sticker",
-        "noerrors"
+        "noerrors",
+        "hobby"
       ],
       "tenure": null,
       "department": [],
@@ -349,7 +350,8 @@ window.STICKERBOOK_DATA = {
         "8march26",
         "NY26",
         "BD26",
-        "hunter"
+        "hunter",
+        "hobby"
       ],
       "tenure": null,
       "department": [
@@ -458,7 +460,8 @@ window.STICKERBOOK_DATA = {
         "darkpro",
         "Bonus",
         "hobby",
-        "therapy"
+        "therapy",
+        "BD26"
       ],
       "tenure": "1year",
       "department": [],
@@ -571,7 +574,8 @@ window.STICKERBOOK_DATA = {
         "BD26",
         "hal_artf",
         "darkpro",
-        "therapy"
+        "therapy",
+        "hobby"
       ],
       "tenure": "2yearsNM",
       "department": [
@@ -610,10 +614,9 @@ window.STICKERBOOK_DATA = {
         "stabilno",
         "noerrors",
         "hal_artf",
-        "2years",
         "hunter"
       ],
-      "tenure": "1year",
+      "tenure": "2years",
       "department": [],
       "avatarSrc": "team/Galina.jpg",
       "birthday": "13.01",
@@ -976,7 +979,8 @@ window.STICKERBOOK_DATA = {
         "BD25",
         "8march26",
         "NY26",
-        "BD26"
+        "BD26",
+        "hobby"
       ],
       "tenure": "2years",
       "department": [],
