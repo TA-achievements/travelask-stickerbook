@@ -514,7 +514,7 @@ window.STICKERBOOK_DATA = {
       "tenure": "1year",
       "department": [],
       "avatarSrc": "team/Tatiana.jpg",
-      "birthday": "06.04",
+      "birthday": "06.04.1995",
       "zodiac": "♈️ Овен",
       "city": null,
       "hobby": null,

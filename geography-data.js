@@ -85,5 +85,12 @@ window.STICKERBOOK_GEOGRAPHY = [
     lat: 16.0486,
     lon: 108.2206,
     members: ["Дуванова Виктория"],
+  }, 
+{
+    city: "Арекипаг",
+    country: "Перу",
+    lat: -16.3986,
+    lon: -71.5369,
+    members: ["Куницына Татьяна"],
   },
 ];
