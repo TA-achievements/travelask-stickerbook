@@ -65,27 +65,7 @@ window.STICKERBOOK_DATA = {
       "interview": "https://t.me/c/2088446609/476",
       "fact": "Могу говорить на трёх языках"
     },
-    {
-      "id": "alla",
-      "name": "Арчакова Алла",
-      "role": "Модератор",
-      "avatar": "Alla",
-      "startDate": "2026-03-16",
-      "achievements": [
-        "pochti",
-        "BD26"
-      ],
-      "tenure": null,
-      "department": [],
-      "avatarSrc": "team/Alla.jpg",
-      "birthday": "30.04",
-      "zodiac": "♉️ Телец",
-      "city": null,
-      "hobby": null,
-      "interview": null,
-      "fact": null
-    },
-    {
+      {
       "id": "bdaria",
       "name": "Барабанова Дарья",
       "role": "Отдел безопасности",
@@ -113,7 +93,7 @@ window.STICKERBOOK_DATA = {
       "avatarSrc": null,
       "birthday": "27.07.1995",
       "zodiac": "♌️ Лев",
-      "city": null,
+      "city": "Нижневартовск",
       "hobby": null,
       "interview": "https://t.me/c/1831160384/465",
       "fact": "Я в равной степени состою из воды, сахара и чёрного юмора"
@@ -229,9 +209,9 @@ window.STICKERBOOK_DATA = {
       "tenure": "3years",
       "department": [],
       "avatarSrc": "team/Alina.jpg",
-      "birthday": "02.02",
+      "birthday": "02.02.2001",
       "zodiac": "♒️ Водолей",
-      "city": null,
+      "city": "посёлок Южный",
       "hobby": null,
       "interview": "https://t.me/c/1831160384/816",
       "fact": "24 на 7 в наушниках"
@@ -728,9 +708,9 @@ window.STICKERBOOK_DATA = {
       "tenure": "3years",
       "department": [],
       "avatarSrc": "team/Daria.jpg",
-      "birthday": "13.04",
+      "birthday": "13.04.1992",
       "zodiac": "♈️ Овен",
-      "city": null,
+      "city": "Воронеж",
       "hobby": null,
       "interview": "https://t.me/c/1831160384/410",
       "fact": "Прыгала с парашютом. Без инструктора"
@@ -752,9 +732,9 @@ window.STICKERBOOK_DATA = {
       "tenure": null,
       "department": [],
       "avatarSrc": "team/Valeria R.jpg",
-      "birthday": "27.08",
+      "birthday": "27.08.1999",
       "zodiac": "♍️ Дева",
-      "city": null,
+      "city": "Шумерля",
       "hobby": null,
       "interview": null,
       "fact": null
@@ -780,9 +760,9 @@ window.STICKERBOOK_DATA = {
         "bezopasnost"
       ],
       "avatarSrc": "team/Ilona.jpg",
-      "birthday": "12.01",
+      "birthday": "12.01.1983",
       "zodiac": "♑️ Козерог",
-      "city": null,
+      "city": "Воскресенск",
       "hobby": null,
       "interview": "https://t.me/c/1831160384/901",
       "fact": "Каждую неделю я изучаю новые законопроекты, чтобы быть в курсе изменений в законодательстве"
@@ -945,7 +925,7 @@ window.STICKERBOOK_DATA = {
       "avatarSrc": "team/Lilia.jpg",
       "birthday": "02.08",
       "zodiac": "♌️ Лев",
-      "city": null,
+      "city": "Москва",
       "hobby": null,
       "interview": "https://t.me/c/1831160384/633",
       "fact": null
@@ -1029,9 +1009,9 @@ window.STICKERBOOK_DATA = {
       "tenure": "1year",
       "department": [],
       "avatarSrc": "team/Alena Ch.jpg",
-      "birthday": "23.03",
+      "birthday": "23.03.1997",
       "zodiac": "♈️ Овен",
-      "city": null,
+      "city": "Михайловск",
       "hobby": null,
       "interview": "https://t.me/c/2088446609/452",
       "fact": "Умею предсказывать будущее, используя карты таро. 🔮"
