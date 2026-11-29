@@ -627,7 +627,8 @@ window.STICKERBOOK_DATA = {
         "BD26",
         "stabilno",
         "noerrors",
-        "hal_artf"
+        "hal_artf",
+        "2years"
       ],
       "tenure": "1year",
       "department": [],
