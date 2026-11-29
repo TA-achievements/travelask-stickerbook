@@ -86,4 +86,11 @@ window.STICKERBOOK_GEOGRAPHY = [
     lon: 108.2206,
     members: ["Дуванова Виктория"],
   },
+ {
+    city: "Санкт-Петербург",
+    country: "Россия",
+    lat: 59.938784,
+    lon: 30.314997,
+    members: ["Дженко Валерия"],
+  },
 ];

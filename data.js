@@ -304,9 +304,9 @@ window.STICKERBOOK_DATA = {
       "tenure": null,
       "department": [],
       "avatarSrc": "team/Valeria G.jpg",
-      "birthday": null,
+      "birthday": "1997",
       "zodiac": null,
-      "city": null,
+      "city": "Санкт-Петербург",
       "hobby": null,
       "interview": null,
       "fact": null
@@ -368,7 +368,8 @@ window.STICKERBOOK_DATA = {
         "BD25",
         "8march26",
         "NY26",
-        "BD26"
+        "BD26",
+        "hunter"
       ],
       "tenure": null,
       "department": [
@@ -399,7 +400,8 @@ window.STICKERBOOK_DATA = {
         "BD26",
         "hobby",
         "hal_det",
-        "hal_artf"
+        "hal_artf",
+        "hunter"
       ],
       "tenure": "1year",
       "department": [],
@@ -628,7 +630,8 @@ window.STICKERBOOK_DATA = {
         "stabilno",
         "noerrors",
         "hal_artf",
-        "2years"
+        "2years",
+        "hunter"
       ],
       "tenure": "1year",
       "department": [],
@@ -880,7 +883,8 @@ window.STICKERBOOK_DATA = {
         "nastavnik",
         "starshii",
         "stabilno",
-        "chetcko"
+        "chetcko",
+        "hunter"
       ],
       "tenure": "3yaersNM",
       "department": [
@@ -964,7 +968,8 @@ window.STICKERBOOK_DATA = {
         "stabilno",
         "chetcko",
         "hal_det",
-        "hal_artf"
+        "hal_artf",
+        "hunter"
       ],
       "tenure": "3years",
       "department": [],
@@ -1907,6 +1912,14 @@ window.STICKERBOOK_DATA = {
       "category": "Индивидуальные",
       "file": "chelovechnee_nekuda",
       "src": "achievements/individual/chelovechnee_nekuda.png"
+    },
+    {
+      "id": "hunter",
+      "name": "Охотник за реликвиями",
+      "type": "Обычная",
+      "category": "Активность",
+      "file": "hunter",
+      "src": "achievements/individual/hunter.jpg"
     }
   ]
 };
