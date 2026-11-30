@@ -53,6 +53,32 @@
   @media (min-width: 1024px) {
     .album-tree-sticker { width: clamp(104px, 10vw, 140px); }
   }
+
+  .winter-postmark {
+    position: absolute;
+    right: clamp(10px, 2vw, 24px);
+    bottom: 4px;
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 11px;
+    border: 3px double currentColor;
+    border-radius: 50%;
+    color: #733a48;
+    background: #fbf4e3f5;
+    font: 700 clamp(9px, 1.1vw, 12px)/1.25 Georgia, serif;
+    text-align: center;
+    transform: rotate(-9deg);
+    pointer-events: none;
+  }
+  .winter-postmark-icon { font-size: 1.6em; }
+  .winter-postmark-date {
+    display: block;
+    margin-top: 2px;
+    font-size: .87em;
+    font-weight: 400;
+  }
 </style>
 </head><body>
 <noscript><div><img src="https://mc.yandex.ru/watch/114710105" style="position:absolute; left:-9999px;" alt=""></div></noscript>
@@ -64,6 +90,10 @@
 <section class="hero album-cover" aria-labelledby="album-title">
   <div class="hero-banner-wrap">
     <img class="hero-banner" src="background/hero-winter.webp" fetchpriority="high" alt="TravelAsk — пространство для путешествий и идей">
+    <span class="winter-postmark">
+      <span class="winter-postmark-icon" aria-hidden="true">❄</span>
+      <span>Зимний выпуск<span class="winter-postmark-date">2026–2027</span></span>
+    </span>
   </div>
   <div class="album-cover-copy">
     <h1 id="album-title">Стикербук команды</h1>

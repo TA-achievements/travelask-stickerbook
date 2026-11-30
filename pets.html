@@ -77,7 +77,44 @@
     }
     .pet-gallery .member-name, .pet-gallery .member-role { overflow-wrap: anywhere; }
     .nav [aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }
-  </style>
+  
+    .winter-paw-trail {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 0 18px;
+      color: #526e73;
+      vertical-align: middle;
+      pointer-events: none;
+    }
+    .winter-paw-trail span {
+      width: 21px;
+      height: 23px;
+      background:
+        radial-gradient(ellipse 5px 4px at 50% 73%, currentColor 85%, transparent),
+        radial-gradient(ellipse 2px 3px at 19% 44%, currentColor 80%, transparent),
+        radial-gradient(ellipse 2px 3px at 39% 25%, currentColor 80%, transparent),
+        radial-gradient(ellipse 2px 3px at 62% 25%, currentColor 80%, transparent),
+        radial-gradient(ellipse 2px 3px at 82% 44%, currentColor 80%, transparent);
+      transform: translateY(5px) rotate(59deg);
+      opacity: .7;
+    }
+    .winter-paw-trail span:nth-child(2) {
+      transform: translateY(-4px) rotate(79deg);
+      opacity: .55;
+    }
+    .winter-paw-trail span:nth-child(3) {
+      transform: translateY(-5px) rotate(45deg);
+      opacity: .42;
+    }
+    @media (max-width: 650px) {
+      .winter-paw-trail {
+        display: flex;
+        width: max-content;
+        margin: -10px 8px 10px auto;
+      }
+    }
+</style>
 </head>
 <body>
 <noscript><div><img src="https://mc.yandex.ru/watch/114710105" style="position:absolute; left:-9999px;" alt=""></div></noscript>
@@ -92,6 +129,7 @@
       <a class="pill mint" href="geography.html">География команды</a><a class="pill lav" href="advent.html">Адвент ❄</a></nav>
     </header>
     <h1 class="section-label">Секретный отдел контроля качества</h1>
+    <span class="winter-paw-trail" aria-hidden="true"><span></span><span></span><span></span></span>
     <section class="pet-toolbar" id="petToolbar" aria-label="Фильтры питомцев" hidden>
       <div class="pet-filters" role="group" aria-label="Вид питомца">
         <button class="pill" type="button" data-filter="all" aria-pressed="true">Все</button>
