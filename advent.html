@@ -2,8 +2,8 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<!-- Preserve the authored Advent palette when mobile browsers auto-darken pages. -->
-<meta name="color-scheme" content="only light">
+<!-- This page provides its own light and dark styling. -->
+<meta name="color-scheme" content="light dark">
 <!-- Yandex.Metrika counter -->
 <script>
     (function(m,e,t,r,i,k,a){
@@ -22,6 +22,9 @@
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="darkfix.css?v=2">
 <style>
+  :root { color-scheme: light dark; }
+  .advent-card { color-scheme: only light; }
+
   .advent {
     --gold: #e7c489; --cream: #fff2d6; --pine: #123b36; --red: #843345;
     position: relative; isolation: isolate; max-width: 1040px; margin: 28px auto 40px;
