@@ -614,7 +614,8 @@ window.STICKERBOOK_DATA = {
         "stabilno",
         "noerrors",
         "hal_artf",
-        "hunter"
+        "hunter",
+        "mtravel"
       ],
       "tenure": "2years",
       "department": [],
@@ -1903,7 +1904,23 @@ window.STICKERBOOK_DATA = {
       "type": "Обычная",
       "category": "Активность",
       "file": "hunter",
-      "src": "achievements/individual/hunter.jpg"
+      "src": "achievements/activity/hunter.jpg"
+    },
+    {
+      "id": "mtravel",
+      "name": "Мистическое путешествие",
+      "type": "Обычная",
+      "category": "Активность",
+      "file": "mtravel",
+      "src": "achievements/activity/mtravel.jpg"
+    },
+    {
+      "id": "comfy_boss",
+      "name": "Самый комфортный босс интернета",
+      "type": "Обычная",
+      "category": "Индивидуальные",
+      "file": "mtravel",
+      "src": "achievements/individual/comfy_boss.jpg"
     }
   ]
 };
