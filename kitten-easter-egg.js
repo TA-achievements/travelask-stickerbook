@@ -38,7 +38,9 @@
     }
 
     const kitten = document.createElement("button");
+    const art = document.createElement("span");
     const sprite = document.createElement("img");
+    art.className = "stickerbook-kitten-art";
     const heart = document.createElement("span");
     kitten.className = "stickerbook-kitten";
     kitten.type = "button";
@@ -48,7 +50,8 @@
     heart.className = "stickerbook-kitten-heart";
     heart.setAttribute("aria-hidden", "true");
     heart.textContent = "♥";
-    kitten.append(sprite, heart);
+    art.append(sprite);
+    kitten.append(art, heart);
 
     sprite.addEventListener("load", () => {
       if (!active) return;
@@ -62,15 +65,20 @@
         .stickerbook-kitten {
           position: fixed; z-index: 15; left: 0;
           bottom: max(10px, env(safe-area-inset-bottom, 0px));
-          width: clamp(62px, 11vw, 83px); aspect-ratio: 1;
+          width: clamp(74px, 12vw, 106px); aspect-ratio: 1;
           display: grid; place-items: center; padding: 2px;
           border: 0; border-radius: 12px; background: transparent;
           cursor: pointer; touch-action: manipulation;
         }
         .stickerbook-kitten:focus-visible { outline: 2px solid #c59bf7; }
-        .stickerbook-kitten img {
-          display: block; width: 100%; height: auto; pointer-events: none;
+        .stickerbook-kitten-art {
+          position: relative; display: block; width: 100%; aspect-ratio: 1;
+          overflow: hidden; pointer-events: none;
           filter: drop-shadow(0 2px 3px #20103559);
+        }
+        .stickerbook-kitten-art img {
+          position: absolute; top: 0; left: -600%;
+          display: block; width: 700%; max-width: none; height: auto;
         }
         .stickerbook-kitten-heart {
           position: absolute; top: 0; left: 62%; opacity: 0; pointer-events: none;
@@ -84,14 +92,26 @@
       const still = reducedMotion.matches || typeof kitten.animate !== "function";
       const routeDuration = 8500;
       let route;
-      let stride;
+      let frameRequest;
+      let petting = false;
+
+      function drawFrame() {
+        const elapsed = Number(route.currentTime) || 0;
+        const stopStart = routeDuration * .42;
+        const stopEnd = routeDuration * .60;
+        const moving = !petting && (elapsed < stopStart || elapsed >= stopEnd);
+        const runningTime = elapsed < stopStart ? elapsed : elapsed - stopEnd;
+        const frame = moving ? Math.floor(runningTime / 100) % 6 : 6;
+        sprite.style.left = `${-100 * frame}%`;
+        frameRequest = requestAnimationFrame(drawFrame);
+      }
       let hideTimer;
       let greetingTimer;
       removeKitten = () => {
         clearTimeout(hideTimer);
         clearTimeout(greetingTimer);
         route?.cancel();
-        stride?.cancel();
+        cancelAnimationFrame(frameRequest);
         kitten.remove();
         style.remove();
         removeKitten = undefined;
@@ -107,11 +127,7 @@
           { transform: "translateX(43vw)", offset: 0.60 },
           { transform: "translateX(103vw)", offset: 1 },
         ], { duration: routeDuration, fill: "both" });
-        stride = sprite.animate([
-          { transform: "translateY(0) rotate(-2deg)", offset: 0 },
-          { transform: "translateY(-2px) rotate(2deg)", offset: 0.5 },
-          { transform: "translateY(0) rotate(-2deg)", offset: 1 },
-        ], { duration: 390, iterations: Infinity });
+        drawFrame();
         route.onfinish = removeKitten;
       }
 
@@ -122,7 +138,7 @@
         }
 
         route.pause();
-        stride.pause();
+        petting = true;
         heart.animate([
           { opacity: 0, transform: "translateY(3px) scale(.8)" },
           { opacity: 1, transform: "translateY(-9px) scale(1.15)", offset: 0.3 },
@@ -130,7 +146,7 @@
         ], { duration: 1000, easing: "ease-out" });
         greetingTimer = setTimeout(() => {
           route.play();
-          stride.play();
+          petting = false;
         }, 1050);
       }, { once: true });
     }, { once: true });
@@ -139,7 +155,7 @@
     }).formatToParts();
     const date = Object.fromEntries(dateParts.map(({ type, value }) => [type, value]));
     const holiday = date.month === "12" || (date.month === "1" && Number(date.day) <= 8);
-    const costume = holiday ? "kitten-easter-egg-holiday.webp" : "kitten-easter-egg.webp";
+    const costume = holiday ? "kitten-holiday-run.webp" : "kitten-run.webp";
     sprite.src = new URL(costume, script.src).href;
   }
 
